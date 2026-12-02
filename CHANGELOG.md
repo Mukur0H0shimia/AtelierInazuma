@@ -2,6 +2,10 @@
 
 *English below.*
 
+## 4.1.2
+
+- **Apparition d'un esprit guerrier** (fiche de l'esprit, case « Apparition ») : choisir l'apparition « (original) » n'était pas enregistré. La fiche revenait à « Selon l'élément » et, si l'élément avait été changé, l'esprit gardait l'apparition de cet élément. Maintenant, chaque choix est gardé tel quel ; seul « Selon l'élément » suit l'élément.
+
 ## 4.1.1
 
 - **Maillots** : « Créer » échouait (« No such file or directory … .g4tx ») quand l'Atelier avait été déplacé ou réinstallé dans un autre dossier. Les maillots retrouvent maintenant leurs fichiers tout seuls.
@@ -282,6 +286,10 @@
 ---
 
 # Update log — Atelier Inazuma
+
+## 4.1.2
+
+- **Keshin summon** (Keshin sheet, "Appearance" box): choosing the "(original)" summon was not saved. The sheet went back to "By element" and, if the element had been changed, the Keshin kept that element's summon. Now every choice is kept as is; only "By element" follows the element.
 
 ## 4.1.1
 

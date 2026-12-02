@@ -2314,8 +2314,10 @@ def regler_stats(mod, code, brut, cosm=None, invoc=None, effets=None):
             ok = [x for x in esprits.invocations_possibles(CFG, reg[k]) if x['scene'] == invoc['scene'] and x['esprit'] == invoc['esprit']]
             if not ok:
                 return {'ok': False, 'erreur': 'apparition impossible pour cette copie'}
-            if not (ok[0]['esprit'] == reg[k]['base'] and ok[0]['scene'] == esprits.scene_invocation_choix(CFG, reg[k])):
-                reg[k]['invocation'] = dict(ok[0], etat='emprunt', choisie=True)
+            # (02/12, retour de muku : « quand on choisit une apparition ça ne l'enregistre pas ») celle de l'ORIGINAL n'était
+            # pas gardée : vue comme « automatique », plan_invocation remettait celle de l'élément dès que l'élément avait changé
+            # (fiche rouverte : « Selon l'élément »). Tout choix explicite est gardé ; seul « Selon l'élément » reste automatique.
+            reg[k]['invocation'] = dict(ok[0], etat='emprunt', choisie=True)
     if genre == 'esprit':                  # (23/11) élément changé : l'invocation de cet élément (moteur/esprits.py)
         try:
             inv = esprits.plan_invocation(CFG, reg[k])
